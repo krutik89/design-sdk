@@ -1,0 +1,30 @@
+{
+"name": "design-sdk",
+"version": "1.0.0",
+
+"main": "index.cjs",
+"module": "index.js",
+"types": "index.d.ts",
+
+"exports": {
+".": {
+"import": "./index.js",
+"require": "./index.cjs",
+"types": "./index.d.ts"
+},
+"./style.css": "./style.css"
+},
+
+"files": [
+"index.js",
+"index.cjs",
+"index.d.ts",
+"types",
+"style.css"
+],
+
+"peerDependencies": {
+"react": ">=17",
+"react-dom": ">=17"
+}
+}
